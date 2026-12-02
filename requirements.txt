@@ -1,0 +1,10 @@
+mcp>=2.0.0
+pandas>=2.0.0
+numpy>=1.26.0
+pyreadstat>=1.2.0
+scipy>=1.12.0
+statsmodels>=0.14.0
+scikit-learn>=1.4.0
+lifelines>=0.28.0
+pingouin>=0.5.4
+factor_analyzer>=0.5.1

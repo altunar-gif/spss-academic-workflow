@@ -1,0 +1,6 @@
+{
+  "name": "spss-academic-workflow",
+  "displayName": "SPSS Academic Workflow",
+  "version": "1.0.0",
+  "description": "Translates textual commands into SPSS syntax, executes statistical analyses on .sav/.csv/.xlsx files, performs assumption checks, and generates APA 7th edition tables and reporting."
+}

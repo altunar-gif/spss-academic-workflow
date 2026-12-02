@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "spss-academic-tools": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\arif altun\\.gemini\\config\\plugins\\spss-academic-workflow\\server.py"
+      ]
+    }
+  }
+}
